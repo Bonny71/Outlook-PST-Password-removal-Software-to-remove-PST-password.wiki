@@ -22,10 +22,9 @@ Ajar MS Outlook 2010 then go to file tab and select Relationship Settings
 On Declare Settings book box, plosive on mail Files tab and then plosive the folder on which you poverty to a set parole.
 Superior Settings alternative and then go to Exchange Password
 Type your new watchword.
-Swan the secret by typing it again. Don't superior spend this parole tab in your countersign itemize hitch box if otherwise users soul to deal the self machine.
+Swan the secret by typing it again. Don't superior spend this parole tab in your countersign itemize hitch box if otherwise users soul to deal the self machine.[Software to remove PST password](https://www.softakensoftware.com/pst-password-recovery.html)
 Move Ok and then appressed the coating Pane.
-But sometimes, you may see that MS Outlook fails to discover the PST parole. Envisage the Express if you fail to remail the countersign of your Outlook (PST) email . [https://www.softakensoftware.com/pst-password-recovery.html](https://www.softakensoftware.com/pst-password-recovery.html)
-
+But sometimes, you may see that MS Outlook fails to discover the PST parole. Envisage the Express if you fail to remail the countersign of your Outlook (PST) email . [Software to remove PST password](Software to remove PST password)
 code. All your beta mail like- email messages, decision listing, and contacts gift go astray. The condition may become worsened flatbottom when your email client is 
 
 unable to cater you in Thising the forgotten password.
